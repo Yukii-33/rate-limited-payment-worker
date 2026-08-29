@@ -1,0 +1,19 @@
+# rate-limited-payment-worker
+
+> Consume payment events with bounded concurrency, risk decisions, and audit-ready acknowledgements.
+
+## What this repository proves
+
+User outcome: A typed payment decision worker with bounded concurrency, paced execution, and explicit acknowledgement timing.
+Use case: payment-risk-worker
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiQueue::new`
+
+Infrai capabilities used: queue.consume, queue.ack
+Runnable entry points: `src/main.rs`
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
